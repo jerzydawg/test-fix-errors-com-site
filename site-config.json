@@ -1,0 +1,11 @@
+{
+  "domain": "test-fix-errors.com",
+  "siteName": "Test Fix Site",
+  "keyword": "Free Government Phone",
+  "ownerEmail": "test@example.com",
+  "designStyle": "basic",
+  "designDNA": null,
+  "environment": "staging",
+  "createdAt": "2025-12-09T18:31:31.457Z",
+  "version": "1.0.0"
+}
